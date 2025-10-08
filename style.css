@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to top right, #ffd1dc, #fff6f6);
+  font-family: 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+}
+
+.container {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.intro-text {
+  font-size: 2em;
+  color: #ff3366;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.name {
+  font-size: 2.5em;
+  margin-top: 30px;
+  color: #cc0066;
+}
+
+.message {
+  font-size: 1.2em;
+  margin: 40px auto;
+  color: #333;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+button {
+  background-color: #ff6699;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #cc3366;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Floating balloons (hearts/stars) */
+.balloons::before,
+.balloons::after {
+  content: "💖 💫 🎈 💕 🌟 ";
+  position: fixed;
+  font-size: 2em;
+  animation: float 20s linear infinite;
+  opacity: 0.5;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh) rotate(0deg); left: 10%; }
+  100% { transform: translateY(-100vh) rotate(360deg); left: 90%; }
+}
